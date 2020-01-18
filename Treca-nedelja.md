@@ -1,4 +1,4 @@
-# Treca nedelja :
+
     - Animirano je odskakanje loptice kada udari u prepreku
     - Ubaceno je registrovanje udarca,tj da li loptica treba da propadne
     - Postavljena su neka polja koja treba izbegavati
