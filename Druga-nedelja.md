@@ -1,4 +1,4 @@
-# Druga nedelja :
+
     - Postavljene su pocetne prepreke
     - Ubacene su osnovne komande za pomeranje prepreka
     - Zapocet rad na animaciji loptice
