@@ -1,4 +1,4 @@
-# Prva nedelja : 
+ 
     - Kreirani su valjak i lopta
     - Ukljuceno je osvetljenje
 ### Snimak ekrana :
